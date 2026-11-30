@@ -956,8 +956,30 @@
       "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3234",
       "expired": false,
       "first_seen": "2026-11-24T17:44:37.015962+00:00"
+    },
+    {
+      "nfb_id": "2026/3299",
+      "titel": "Informationsservice wegen Veranstaltung",
+      "km_von": 498.0,
+      "km_bis": 508.0,
+      "gueltig_ab": "30. Nov. 2026 19:00\n                                Uhr",
+      "gueltig_bis": "30. Nov. 2026 19:45\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3299",
+      "expired": false,
+      "first_seen": "2026-11-30T10:37:25.833499+00:00"
+    },
+    {
+      "nfb_id": "2026/3300",
+      "titel": "Nachricht wegen Veranstaltung: Sperre",
+      "km_von": 498.0,
+      "km_bis": 508.0,
+      "gueltig_ab": "30. Nov. 2026 19:00\n                                Uhr",
+      "gueltig_bis": "30. Nov. 2026 19:45\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3300",
+      "expired": false,
+      "first_seen": "2026-11-30T10:37:26.148259+00:00"
     }
   ],
-  "count": 87,
-  "updated_at": "2026-11-30T01:20:55.032642+00:00"
+  "count": 89,
+  "updated_at": "2026-11-30T10:37:36.333660+00:00"
 }
