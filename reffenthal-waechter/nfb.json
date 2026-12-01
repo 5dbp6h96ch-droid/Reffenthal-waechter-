@@ -989,8 +989,19 @@
       "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3314",
       "expired": false,
       "first_seen": "2026-11-30T23:43:10.932898+00:00"
+    },
+    {
+      "nfb_id": "2026/3326",
+      "titel": "Nachricht wegen Peilarbeiten: besondere Vorsicht, Sog und Wellenschlag vermeiden",
+      "km_von": 292.2,
+      "km_bis": 292.2,
+      "gueltig_ab": "2. Dez. 2026 11:00\n                                Uhr",
+      "gueltig_bis": "2. Dez. 2026 15:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3326",
+      "expired": false,
+      "first_seen": "2026-12-01T12:15:01.266821+00:00"
     }
   ],
-  "count": 90,
-  "updated_at": "2026-11-30T23:43:20.095687+00:00"
+  "count": 91,
+  "updated_at": "2026-12-01T12:15:09.408345+00:00"
 }

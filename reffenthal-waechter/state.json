@@ -1,6 +1,6 @@
 {
-  "last_pegel_cm": 275,
-  "last_pegel_time": "2026-12-01T00:30:00+01:00",
+  "last_pegel_cm": 277,
+  "last_pegel_time": "2026-12-01T13:00:00+01:00",
   "history": [
     {
       "cm": 224,
@@ -15597,9 +15597,13 @@
     {
       "cm": 275,
       "ts": "2026-12-01T00:30:00+01:00"
+    },
+    {
+      "cm": 277,
+      "ts": "2026-12-01T13:00:00+01:00"
     }
   ],
-  "last_daily_report_date": "2026-11-30",
+  "last_daily_report_date": "2026-12-01",
   "gauges": {
     "57090802-c51a-4d09-8340-b4453cd0e1f5": {
       "last_pegel_cm": 76,
