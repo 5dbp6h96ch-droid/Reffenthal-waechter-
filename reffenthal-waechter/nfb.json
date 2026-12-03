@@ -1011,8 +1011,41 @@
       "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3339",
       "expired": false,
       "first_seen": "2026-12-02T10:56:55.163078+00:00"
+    },
+    {
+      "nfb_id": "2026/3344",
+      "titel": "Nachricht wegen Schifffahrtszeichen geändert",
+      "km_von": 163.7,
+      "km_bis": 170.0,
+      "gueltig_ab": "26. Okt. 2026 07:00\n                                Uhr",
+      "gueltig_bis": "31. Mrz. 2027 22:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3344",
+      "expired": false,
+      "first_seen": "2026-12-03T13:25:32.600516+00:00"
+    },
+    {
+      "nfb_id": "2026/3345",
+      "titel": "Nachricht wegen Baggerarbeiten: Sog und Wellenschlag vermeiden, Überholverbot, Begegnungsverbot",
+      "km_von": 156.0,
+      "km_bis": 163.6,
+      "gueltig_ab": "8. Dez. 2026 07:00\n                                Uhr",
+      "gueltig_bis": "15. Dez. 2026 17:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3345",
+      "expired": false,
+      "first_seen": "2026-12-03T13:25:32.967561+00:00"
+    },
+    {
+      "nfb_id": "2026/3351",
+      "titel": "Nachricht wegen Arbeiten: Sog und Wellenschlag vermeiden",
+      "km_von": 640.3,
+      "km_bis": 640.3,
+      "gueltig_ab": "9. Dez. 2026 07:30\n                                Uhr",
+      "gueltig_bis": "10. Dez. 2026 17:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3351",
+      "expired": false,
+      "first_seen": "2026-12-03T13:25:35.215853+00:00"
     }
   ],
-  "count": 92,
-  "updated_at": "2026-12-02T10:57:02.990139+00:00"
+  "count": 95,
+  "updated_at": "2026-12-03T13:25:46.675058+00:00"
 }
