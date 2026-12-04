@@ -1044,8 +1044,30 @@
       "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3351",
       "expired": false,
       "first_seen": "2026-12-03T13:25:35.215853+00:00"
+    },
+    {
+      "nfb_id": "2026/3372",
+      "titel": "Nachricht wegen Arbeiten: Überholverbot, Sog und Wellenschlag vermeiden, besondere Vorsicht",
+      "km_von": 777.0,
+      "km_bis": 779.2,
+      "gueltig_ab": "4. Dez. 2026 11:00\n                                Uhr",
+      "gueltig_bis": "18. Dez. 2026 12:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3372",
+      "expired": false,
+      "first_seen": "2026-12-04T17:27:29.613550+00:00"
+    },
+    {
+      "nfb_id": "2026/3376",
+      "titel": "Nachricht wegen andere: besondere Vorsicht, Sog und Wellenschlag vermeiden",
+      "km_von": 492.8,
+      "km_bis": 492.8,
+      "gueltig_ab": "5. Dez. 2026 07:00\n                                Uhr",
+      "gueltig_bis": "5. Dez. 2026 16:00\n                                    Uhr",
+      "url": "https://www.elwis.de/DE/dynamisch/Nfb/NfbDetailview:elwis_nfb_search:2026/3376",
+      "expired": false,
+      "first_seen": "2026-12-04T17:27:31.309602+00:00"
     }
   ],
-  "count": 95,
-  "updated_at": "2026-12-04T08:24:17.485839+00:00"
+  "count": 97,
+  "updated_at": "2026-12-04T17:27:38.521220+00:00"
 }
