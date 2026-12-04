@@ -6,15 +6,16 @@ Robuste Erkennung: funktioniert auch wenn sich das Seitenlayout ändert.
 import logging
 import re
 from datetime import datetime, timezone
+from html import unescape
 
 import requests  # noqa: E402  (immer verfügbar in reffenthal-waechter env)
 
-MCK_URL = "https://www.mck-mannheim.de/"
+MCK_URL = "https://mck-mannheim.de/de/bootstankstelle/"
 logger = logging.getLogger(__name__)
 
 
 def fetch_prices() -> dict:
-    """Holt Kraftstoffpreise von www.mck-mannheim.de.
+    """Holt Kraftstoffpreise und Preisstand von der MCK-Tankstellenseite.
 
     Returns:
         Dict mit source, petrol, diesel, unit, sourceDate, checkedAt.
@@ -44,7 +45,7 @@ def fetch_prices() -> dict:
         return result
 
     # Plain-Text nach Tag-Strip (Fallback-Basis)
-    plain = re.sub(r"<[^>]+>", " ", html)
+    plain = unescape(re.sub(r"<[^>]+>", " ", html))
 
     for fuel, key in [("Benzin", "petrol"), ("Diesel", "diesel")]:
         # Primär: Format mit Superscript-Drittelstelle
